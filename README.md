@@ -1,3 +1,4 @@
+<img width="1344" height="756" alt="sat" src="https://github.com/user-attachments/assets/f6bd0939-6b51-4260-9d16-4461bf9a3bca" />
 # Staff Acknowledgement Tracker (SAT)
 
 ## Student Details
