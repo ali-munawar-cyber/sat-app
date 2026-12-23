@@ -1,0 +1,43 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+/* Dark mode base styles */
+:root {
+  --sat-bg: #f8fafc;
+  --sat-card: #ffffff;
+  --sat-border: #e2e8f0;
+  --sat-text: #0f172a;
+  --sat-text-muted: #64748b;
+}
+.dark {
+  --sat-bg: #0f172a;
+  --sat-card: #1e293b;
+  --sat-border: #334155;
+  --sat-text: #f1f5f9;
+  --sat-text-muted: #94a3b8;
+  color-scheme: dark;
+}
+/* Smooth transition for dark mode */
+html {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+/* Sonner toast dark mode overrides */
+.dark [data-sonner-toaster] [data-sonner-toast] {
+  --normal-bg: #1e293b;
+  --normal-border: #334155;
+  --normal-text: #f1f5f9;
+}
+/* Hide scrollbar for sidebar */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
